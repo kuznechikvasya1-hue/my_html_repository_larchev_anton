@@ -1,0 +1,46 @@
+.header {
+    display: flex;
+    background-color: blueviolet;
+    color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 32px;
+    justify-content: space-between;
+    flex-direction: row;
+    font-size: large;
+}
+
+.in_text {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: 64px;
+    font-size:medium;
+    align-items: center;
+}
+
+.boder {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(132, 2, 255);
+    padding: 20px 20px 20px 20px;
+    display: flex;
+    height: 78.5%;
+    overflow: hidden;
+    
+}
+
+.top_text {
+    color: aqua;
+    font-size: 48px;
+}
+
+.footer {
+    display: flex;
+    background-color: blueviolet;
+    color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 16px;
+    justify-content: center;
+    flex-direction: row;
+    gap: 5px;
+    font-size: large;
+}
